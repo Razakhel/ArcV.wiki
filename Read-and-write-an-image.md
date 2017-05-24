@@ -1,13 +1,14 @@
-As of now, ArcV works with matrices of the type uint8_t (or unsigned char). A matrix is defined by:
+As of now, ArcV works with matrices of the type float. A matrix is defined by:
 
 ```cpp
 Arcv::Matrix<T> mat;
 ```
 
-You should then work with `Arcv::Matrix<uint8_t>`, though an alternative is available:
+You should then work with `Arcv::Matrix<float>`, though an alternative is available:
 
 ```cpp
-Arcv::Mat mat;  // Mat is typedef'd to Matrix<uint8_t>
+Arcv::Matrix<> mat;  // Default template parameter is set to float
+Arcv::Mat mat;  // Mat is typedef'd to Matrix<>
 ```
 
 Now, back to business. To read an image, you simply have to call:
