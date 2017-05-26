@@ -19,7 +19,7 @@ Original image:
 
 | Filter | Output image |
 | :--------: | :----------: |
-| **ARCV_FILTER_TYPE_GAUSSIAN_BLUR** | ![Blurred Lena](http://imgur.com/LGHlGtM.png) |
+| **ARCV_FILTER_TYPE_GAUSSIAN_BLUR** | ![Blurred Lena](http://imgur.com/V8saZEr.png) |
 | **ARCV_FILTER_TYPE_SHARPEN** | ![Sharpened Lena](http://imgur.com/qqTuNgT.png) |
 | **ARCV_FILTER_TYPE_EDGE_DETECTION** | ![Edge-detected Lena](http://imgur.com/GnapwmP.png) |
 | **ARCV_FILTER_TYPE_EMBOSS** | ![Embossed Lena](http://imgur.com/UpNRv6f.png) |
