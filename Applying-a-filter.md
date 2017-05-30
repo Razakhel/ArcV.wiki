@@ -10,7 +10,7 @@ ARCV_FILTER_TYPE_EMBOSS
 You can call this feature with the following line:
 
 ```cpp
-Arcv::Image::applyFilter<F>(mat);
+Arcv::Image::applyFilter<ARCV_FILTER_TYPE_XXX>(mat);
 ```
 
 Original image:
