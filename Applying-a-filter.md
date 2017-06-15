@@ -11,7 +11,7 @@ ARCV_FILTER_TYPE_SOBEL
 You can call this feature with the following line:
 
 ```cpp
-Arcv::Image::applyFilter<ARCV_FILTER_TYPE_XXX>(mat);
+Arcv::Matrix<> res = Arcv::Image::applyFilter<ARCV_FILTER_TYPE_XXX>(mat);
 ```
 
 Original image:
