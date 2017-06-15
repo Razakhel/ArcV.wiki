@@ -1,7 +1,7 @@
 With ArcV, it is extremely easy to modify an image's colorspace. It just requires one function call, where the parameter `mat` is an image:
 
 ```cpp
-Arcv::Image::changeColorspace<ARCV_COLORSPACE_XXXXX>(mat);  // "mat" is an Arcv::Mat (or Arcv::Matrix<uint8_t>)
+Arcv::Matrix<> res = Arcv::Image::changeColorspace<ARCV_COLORSPACE_XXXXX>(mat);  // "mat" is an Arcv::Mat (or Arcv::Matrix<>)
 ```
 
 The template `ARCV_COLORSPACE_XXXXX` is to be subsituted with any of the following values:
@@ -17,7 +17,7 @@ ARCV_COLORSPACE_HSV         // Hue/Saturation/Value, useful in case of color thr
 And here goes! Just write your image to a file if you want to see the result:
 
 ```cpp
-Arcv::Image::write("output.png", mat);
+Arcv::Image::write("output.png", res);
 ```
 
 Original image (simple RGB colorspace):
