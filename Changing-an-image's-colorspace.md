@@ -27,6 +27,6 @@ Original image (simple RGB colorspace):
 | Colorspace | Output image |
 | :--------: | :----------: |
 | **ARCV_COLORSPACE_GRAY** | ![Lena Grayscale](http://i.imgur.com/XKsYARW.png) |
-| **ARCV_COLORSPACE_HSV** | ![Lena HSV](http://i.imgur.com/Y0aVgRG.png) |
+| **ARCV_COLORSPACE_HSV** | ![Lena HSV](http://imgur.com/gC4Lggj.png) |
 
 _Note: HSV output is not meant to be shown, this is why the result is nonsense._
