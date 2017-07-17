@@ -20,12 +20,12 @@ Original image:
 
 | Filter | Output image |
 | :--------: | :----------: |
-| **ARCV_FILTER_TYPE_GAUSSIAN_BLUR** | ![Blurred Lena](http://imgur.com/V8saZEr.png) |
-| **ARCV_FILTER_TYPE_SHARPEN** | ![Sharpened Lena](http://imgur.com/qqTuNgT.png) |
-| **ARCV_FILTER_TYPE_EDGE_DETECTION** | ![Edge-detected Lena](http://imgur.com/GnapwmP.png) |
-| **ARCV_FILTER_TYPE_EMBOSS** | ![Embossed Lena](http://imgur.com/UpNRv6f.png) |
-| **ARCV_FILTER_TYPE_SOBEL** | ![Sobeled Lena](http://imgur.com/1eKSoFj.png) |
+| **ARCV_FILTER_TYPE_GAUSSIAN_BLUR** | ![Blurred Lena](http://imgur.com/pEpyIz1.png) |
+| **ARCV_FILTER_TYPE_SHARPEN** | ![Sharpened Lena](http://imgur.com/60JOVVv.png) |
+| **ARCV_FILTER_TYPE_EDGE_DETECTION** | ![Edge-detected Lena](http://imgur.com/a0jAZLL.png) |
+| **ARCV_FILTER_TYPE_EMBOSS** | ![Embossed Lena](http://imgur.com/60JOVVv.png) |
+| **ARCV_FILTER_TYPE_SOBEL** | ![Sobeled Lena](http://imgur.com/q1BFO6f.png) |
 
 This obviously works for any number of channels your image has. As such, an emboss filter applied onto a grayscale image would output:
 
-![Gray embossed Lena](http://imgur.com/OCNLhZK.png)
+![Gray embossed Lena](http://imgur.com/JE9jk9t.png)
