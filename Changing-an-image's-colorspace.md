@@ -1,7 +1,7 @@
 With ArcV, it is extremely easy to modify an image's colorspace. It just requires one function call, where the parameter `mat` is an image:
 
 ```cpp
-Arcv::Matrix<> res = Arcv::Image::changeColorspace<ARCV_COLORSPACE_XXXXX>(mat);  // "mat" is an Arcv::Mat (or Arcv::Matrix<>)
+Arcv::Matrix<float> res = Arcv::Image::changeColorspace<ARCV_COLORSPACE_XXXXX>(mat);  // "mat" is an Arcv::Mat (or Arcv::Matrix<>)
 ```
 
 The template `ARCV_COLORSPACE_XXXXX` is to be subsituted with any of the following values:
