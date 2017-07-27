@@ -3,7 +3,7 @@ You can apply any of the predefined filters available in ArcV. As of now, there 
 ```cpp
 ARCV_FILTER_TYPE_GAUSSIAN_BLUR
 ARCV_FILTER_TYPE_SHARPEN
-ARCV_FILTER_TYPE_EDGE_DETECTION
+ARCV_FILTER_TYPE_EDGE_ENHANCEMENT
 ARCV_FILTER_TYPE_EMBOSS
 ARCV_FILTER_TYPE_SOBEL
 ```
@@ -22,7 +22,7 @@ Original image:
 | :--------: | :----------: |
 | **ARCV_FILTER_TYPE_GAUSSIAN_BLUR** | ![Blurred Lena](http://imgur.com/pEpyIz1.png) |
 | **ARCV_FILTER_TYPE_SHARPEN** | ![Sharpened Lena](http://imgur.com/60JOVVv.png) |
-| **ARCV_FILTER_TYPE_EDGE_DETECTION** | ![Edge-detected Lena](http://imgur.com/a0jAZLL.png) |
+| **ARCV_FILTER_TYPE_EDGE_ENHANCEMENT** | ![Edge-enhanced Lena](http://imgur.com/a0jAZLL.png) |
 | **ARCV_FILTER_TYPE_EMBOSS** | ![Embossed Lena](http://imgur.com/60JOVVv.png) |
 | **ARCV_FILTER_TYPE_SOBEL** | ![Sobeled Lena](http://imgur.com/q1BFO6f.png) |
 
