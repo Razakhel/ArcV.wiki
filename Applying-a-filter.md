@@ -5,7 +5,6 @@ ARCV_FILTER_TYPE_GAUSSIAN_BLUR
 ARCV_FILTER_TYPE_SHARPEN
 ARCV_FILTER_TYPE_EDGE_ENHANCEMENT
 ARCV_FILTER_TYPE_EMBOSS
-ARCV_FILTER_TYPE_SOBEL
 ```
 
 You can call this feature with the following line:
@@ -24,7 +23,6 @@ Original image:
 | **ARCV_FILTER_TYPE_SHARPEN** | ![Sharpened Lena](http://imgur.com/60JOVVv.png) |
 | **ARCV_FILTER_TYPE_EDGE_ENHANCEMENT** | ![Edge-enhanced Lena](http://imgur.com/a0jAZLL.png) |
 | **ARCV_FILTER_TYPE_EMBOSS** | ![Embossed Lena](http://imgur.com/60JOVVv.png) |
-| **ARCV_FILTER_TYPE_SOBEL** | ![Sobeled Lena](http://imgur.com/q1BFO6f.png) |
 
 This obviously works for any number of channels your image has. As such, an emboss filter applied onto a grayscale image would output:
 
